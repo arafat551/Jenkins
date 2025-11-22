@@ -1,0 +1,24 @@
+pipeline{
+  agent any 
+  triggers {
+        cron('* * * * *')
+    }
+   stages{
+       stage("Build"){
+           steps{
+              echo "je suis le build" 
+           }
+       }
+       stage("Test"){
+           steps{
+              echo "je suis le test"
+           }
+       }
+       stage("Deploie"){
+           steps{
+             echo "je suis le deploiement"
+           }
+       }
+   }     
+  
+}
