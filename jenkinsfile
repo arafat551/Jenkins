@@ -8,6 +8,8 @@ pipeline{
            steps{
              git "https://github.com/arafat551/Jenkins.git"
            }
+           }
+
        stage("Build"){
            steps{
               echo "je suis le build" 
