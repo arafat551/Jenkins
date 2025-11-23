@@ -6,7 +6,7 @@ pipeline{
    stages{
        stage("clonnage"){
            steps{
-             git "https://github.com/arafat551/Jenkins.git"
+             git branch: 'main', url: "https://github.com/arafat551/Jenkins.git"
            }
            }
 
